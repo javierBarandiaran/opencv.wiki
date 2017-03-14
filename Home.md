@@ -16,15 +16,15 @@ make install
 * ffmpeg/libswscale/libswscale.a → opencv/3rdparty/lib/libswscale64.a
 
 3. Copy all the C/C++ header files in the FFmpeg source directory to a new OpenCV source directory called \3rdparty\include\ffmpeg_. For example:
-cp /ffmpeg/libavcodec/*.h /opencv/3rdparty/include/ffmpeg_/libavcodec
-cp /ffmpeg/libavdevice/*.h /opencv/3rdparty/include/ffmpeg_/libavdevice
-cp /ffmpeg/libavfilter/*.h /opencv/3rdparty/include/ffmpeg_/libavfilter
-cp /ffmpeg/libavformat/*.h /opencv/3rdparty/include/ffmpeg_/libavformat
-cp /ffmpeg/libavresample/*.h /opencv/3rdparty/include/ffmpeg_/libavresample
-cp /ffmpeg/libavutil/*.h /opencv/3rdparty/include/ffmpeg_/libavutil
-cp /ffmpeg/libpostproc/*.h /opencv/3rdparty/include/ffmpeg_/libpostproc
-cp /ffmpeg/libswresample/*.h /opencv/3rdparty/include/ffmpeg_/libswresample
-cp /ffmpeg/libswscale/*.h /opencv/3rdparty/include/ffmpeg_/libswscale
+* cp /ffmpeg/libavcodec/*.h /opencv/3rdparty/include/ffmpeg_/libavcodec
+* cp /ffmpeg/libavdevice/*.h /opencv/3rdparty/include/ffmpeg_/libavdevice
+* cp /ffmpeg/libavfilter/*.h /opencv/3rdparty/include/ffmpeg_/libavfilter
+* cp /ffmpeg/libavformat/*.h /opencv/3rdparty/include/ffmpeg_/libavformat
+* cp /ffmpeg/libavresample/*.h /opencv/3rdparty/include/ffmpeg_/libavresample
+* cp /ffmpeg/libavutil/*.h /opencv/3rdparty/include/ffmpeg_/libavutil
+* cp /ffmpeg/libpostproc/*.h /opencv/3rdparty/include/ffmpeg_/libpostproc
+* cp /ffmpeg/libswresample/*.h /opencv/3rdparty/include/ffmpeg_/libswresample
+* cp /ffmpeg/libswscale/*.h /opencv/3rdparty/include/ffmpeg_/libswscale
 
 4. In the OpenCV \3rdparty\ffmpeg folder, create a file called ffopencv.c, with these contents:
 #include "cap_ffmpeg_impl.hpp"
