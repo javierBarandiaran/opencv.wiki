@@ -7,13 +7,13 @@ make install
 
 2. Copy the .a static library archives into a folder in the OpenCV source folder under \3rdparty\lib, and add the suffix 64 for the 64-bit archives:
 
-    ffmpeg/libavcodec/libavcodec.a → opencv/3rdparty/lib/libavcodec64.a
-    ffmpeg/libavdevice/libavdevice.a → opencv/3rdparty/lib/libavdevice64.a
-    ffmpeg/libavfilter/libavfilter.a → opencv/3rdparty/lib/libavfilter64.a
-    ffmpeg/libavformat/libavformat.a → opencv/3rdparty/lib/libavformat64.a
-    ffmpeg/libavutil/libavutil.a → opencv/3rdparty/lib/libavutil64.a
-    ffmpeg/libswresample/libswresample.a → opencv/3rdparty/lib/libswresample64.a
-    ffmpeg/libswscale/libswscale.a → opencv/3rdparty/lib/libswscale64.a
+* ffmpeg/libavcodec/libavcodec.a → opencv/3rdparty/lib/libavcodec64.a
+* ffmpeg/libavdevice/libavdevice.a → opencv/3rdparty/lib/libavdevice64.a
+* ffmpeg/libavfilter/libavfilter.a → opencv/3rdparty/lib/libavfilter64.a
+* ffmpeg/libavformat/libavformat.a → opencv/3rdparty/lib/libavformat64.a
+* ffmpeg/libavutil/libavutil.a → opencv/3rdparty/lib/libavutil64.a
+* ffmpeg/libswresample/libswresample.a → opencv/3rdparty/lib/libswresample64.a
+* ffmpeg/libswscale/libswscale.a → opencv/3rdparty/lib/libswscale64.a
 
 3. Copy all the C/C++ header files in the FFmpeg source directory to a new OpenCV source directory called \3rdparty\include\ffmpeg_. For example:
 cp /ffmpeg/libavcodec/*.h /opencv/3rdparty/include/ffmpeg_/libavcodec
